@@ -38,3 +38,4 @@ The HTML includes the artwork, fonts, game code and an inert Worker section. The
 To test on a computer with Node.js 22.13 or later, run `npx wrangler dev --local`. To check the package without publishing, run `npx wrangler deploy --dry-run`. The export was tested with Wrangler 4.92.0.
 
 See Cloudflare's guides to [GitHub builds](https://developers.cloudflare.com/workers/ci-cd/builds/), [runtime secrets](https://developers.cloudflare.com/workers/configuration/secrets/), [SQLite-backed Durable Objects](https://developers.cloudflare.com/durable-objects/get-started/), and [custom domains](https://developers.cloudflare.com/workers/configuration/routing/custom-domains/).
+<!-- Redeploy v1.0 -->
